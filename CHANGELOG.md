@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.7.0-beta.2] - 2026-12-05
+
+配套桌面端 **Gemineko Hive `v1.2.2+`**：
+
+### Added & Fixed
+- **双池配额真实同步**：接入桌面端 `/api/mobile/status` 下发的 `quotaPools`（Gemini / Claude 双池余量与重置时间），手机观测台配额条实时刷新；
+- **默认浅色主题 & 精简外观**：新装默认 `prism-atelier` 浅色模式，移除「双子星座剧场开屏」「角色换装皮肤」「12 枚控件彩蛋图鉴」与跨端外观/成就同步按钮；
+- **桌宠悬浮窗定制**：默认尺寸收敛为 `56dp`，支持「小 (44dp) / 中 (56dp) / 大 (72dp)」调节与自定义导入 `PNG / GIF / APNG` 贴图；
+- **DeepSeek TTS 支持**：语音朗读新增 DeepSeek TTS 接口选项；
+- **手机端特化内置 MCP（15 工具）**：新增 `mobile_studio_get_capabilities`、`mobile_studio_configure_pet`、`mobile_studio_configure_tts`、`mobile_studio_apply_preset`。
+
 ## [0.7.0-beta.1] - 2026-12-05
 
 首个公开测试版（需配套桌面端 **Gemineko Hive `v1.2.1+`**）：
