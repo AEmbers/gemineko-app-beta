@@ -14,6 +14,19 @@
 
 > **声明**：本项目为面向 **Google Antigravity** 生态的**非官方社区 Android 客户端**，与 Google 无从属、背书或赞助关系。本仓库用于分发 **Gemineko App（Android）公开测试版安装包（Release APK）**、更新日志与问题反馈（Issues）；配套桌面端插件请前往 [AEmbers/gemineko-hive](https://github.com/AEmbers/gemineko-hive/releases/latest)（需 **`v1.2.3+`**）。
 
+## 📸 界面预览
+
+<p align="center">
+  <table>
+    <tr>
+      <td align="center"><img src="docs/screenshots/preview-home-light.png" width="200" alt="星穹主界面（浅色模式）" /><br /><sub><b>星穹主界面 · 浅色模式</b></sub></td>
+      <td align="center"><img src="docs/screenshots/preview-home-dark.png" width="200" alt="星穹主界面（深色模式）" /><br /><sub><b>星穹主界面 · 深色模式</b></sub></td>
+      <td align="center"><img src="docs/screenshots/preview-appearance.png" width="200" alt="外观工坊与主题控件" /><br /><sub><b>外观工坊 · 主题与控件</b></sub></td>
+      <td align="center"><img src="docs/screenshots/preview-hosts.png" width="200" alt="远程主机与电脑桌面桥" /><br /><sub><b>双模引擎 · 远程桌面桥</b></sub></td>
+    </tr>
+  </table>
+</p>
+
 ## 下载与安装（v0.7.0-beta.3）
 
 1. 前往本仓库 [Releases 页面](https://github.com/AEmbers/gemineko-app-beta/releases/latest) 下载：
