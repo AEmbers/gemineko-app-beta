@@ -1,4 +1,30 @@
 # Changelog
+## [0.8.0-beta.5] - 2026-12-07
+
+配套桌面端 **Gemineko Hive `v1.2.8+`**：
+
+### Added & Fixed
+- **修复 MCP Streamable HTTP 会话与 JSON Schema 兼容性（#4）**：同一会话内恒定保持 `Mcp-Session-Id`（仅 `initialize` 首次签发，优先沿用请求头携带值）、`202 Accepted` 空响应体不再附带 `Content-Type: application/json`，并将 `widgetSlots.additionalProperties` 数组型 `"type": ["string", "null"]` 改为 `"type": "string"` 兼容严格 JSON Schema 校验；
+- **零依赖原生视频播放器 `VideoPlayerActivity`**：接入文件阅读器与 `FileProvider` 权限配置，修复手机端点击 `.mp4` 等视频/文件无法打开的问题；
+- **星图抽屉会话管理增强**：支持长按/右键唤出操作菜单，完成会话归档、取消归档、重命名与删除（含桌面端双向同步与本地覆盖持久化）；
+- **AskQuestionCard 交互优化**：去除自定义输入框外置 4 按钮，改为长按/右键唤出悬浮操作胶囊；新提问到达时自动强制滚底。
+
+## [0.8.0-beta.4] - 2026-12-07
+
+配套桌面端 **Gemineko Hive `v1.2.7+`**：
+
+### Fixed
+- 修复本机 PRoot `agy` 模式下无法挂载 26 个内置 MCP 工具的问题：扩展 `McpServerSpec` 支持 HTTP 变体，自动向 `HostKind::LocalProot` 注入 `"gemineko-mobile"` 并同步写入 guest 内 `mcp_config.json`，`gemineko-mcp` 支持同端口协议嗅探与 Streamable HTTP。
+
+## [0.8.0-beta.3] - 2026-12-07
+
+配套桌面端 **Gemineko Hive `v1.2.6+`**：
+
+### Added & Fixed
+- 音频预览播放器改用独立 `MediaPlayer`（进度条 Seek / `-5s` / `+5s` / 系统打开），支持全类型文件流式下载与系统应用/安装器唤起；
+- 输入框 `/` 同步桌面插件与 Skills 斜杠命令，`@` 补全工作区文件；
+- 配合桌面端实时捕获异常终止错误并展示恢复建议；修复 Android 中文字体 LaTeX 豆腐块与横向滑动主轴锁定。
+
 ## [0.8.0-beta.2] - 2026-12-07
 
 配套桌面端 **Gemineko Hive `v1.2.5+`**：
