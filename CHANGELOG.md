@@ -1,4 +1,13 @@
 # Changelog
+## [0.8.0-beta.8] - 2026-12-07
+
+配套桌面端 **Gemineko Hive `v1.2.9+`**：
+
+### Added & Fixed
+- 修复本机 PRoot 工具/MCP 权限策略（默认只读免密、全部自动放行、逐次确认）及 AllowSession 回退无效 optionId、固定审批弹窗停靠栏
+- 修复 Android 17 / 荣耀 MagicOS Shizuku 包可见性与防混淆、四引擎读屏视图树路由与固定 TCP 热重连
+- 修复步骤胶囊失败误标绿对勾与误触全绿庆祝语音、断线自动 session/load 续接上下文及 Working 计时器防卡死
+
 ## [0.8.0-beta.6] - 2026-12-07
 
 配套桌面端 **Gemineko Hive `v1.2.9+`**：

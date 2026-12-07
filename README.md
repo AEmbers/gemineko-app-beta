@@ -27,10 +27,10 @@
   </table>
 </p>
 
-## 下载与安装（v0.8.0-beta.6）
+## 下载与安装（v0.8.0-beta.8）
 
 1. 前往本仓库 [Releases 页面](https://github.com/AEmbers/gemineko-app-beta/releases/latest) 下载：
-   - `gemineko-app-v0.8.0-beta.6-arm64-v8a.apk`
+   - `gemineko-app-v0.8.0-beta.8-arm64-v8a.apk`
    - `SHA256SUMS.txt`（可选，用于校验完整性）
 2. 系统要求：Android 8.0+（`arm64-v8a`，支持 Android 17 Edge-to-Edge 与 16KB ELF 页对齐）。
 3. **升级提示**：如设备上此前装过早期开发 Debug 签名版，首次安装正式签名 Public Beta 前请先卸载旧版；已安装正式签名 Public Beta 的用户可直接覆盖安装或使用 App 内 OTA 更新。
@@ -44,7 +44,7 @@
 ## 已知测试说明与反馈（Issues）
 
 - 若发现桌面直连、渲染、语音朗读或系统权限保活等问题，请在本仓库提交 [New Issue](https://github.com/AEmbers/gemineko-app-beta/issues/new)，并尽量附上：
-  - App 版本号与基米窝版本号（如 `v0.8.0-beta.6` + `v1.2.9`）
+  - App 版本号与基米窝版本号（如 `v0.8.0-beta.8` + `v1.2.9`）
   - 手机型号与系统版本（如 Android 版本 / HyperOS 版本）
   - 复现步骤与截图（请注意遮挡个人局域网 IP / Token 等隐私信息）
 
