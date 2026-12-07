@@ -1,4 +1,11 @@
 # Changelog
+## [0.8.0-beta.6] - 2026-12-07
+
+配套桌面端 **Gemineko Hive `v1.2.9+`**：
+
+### Added & Fixed
+- 修复多台 Android 设备（手机与平板）同时连接同一桌面 Sidecar 互相顶掉线的问题：每台设备自动生成并持久化唯一 sidecar_device_id，读取真实厂商/型号作为设备名称（AEmbers/gemineko-app#71），并配套 Gemineko Hive v1.2.9+ 旧版占位 ID 防互踢兼容兜底（AEmbers/gemineko-hive#52）。
+
 ## [0.8.0-beta.5] - 2026-12-07
 
 配套桌面端 **Gemineko Hive `v1.2.8+`**：
