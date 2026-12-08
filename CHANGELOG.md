@@ -1,4 +1,12 @@
 # Changelog
+## [0.8.0-beta.16] - 2026-12-08
+
+配套桌面端 **Gemineko Hive `v1.2.9+`**：
+
+### Added & Fixed
+- 本机 PRoot 引擎支持自定义工作区目录与手机公共存储 (/storage/emulated/0) 挂载 (#81)
+- 修复分身 QQ 原生语音气泡静音内录（mt6991 HW_SRC_0 + DSP AEC 旁路 + 响度归一）、好友 c2c 投递与 Shizuku+ 6.65s IPC 卡滞 (#82)
+
 ## [0.8.0-beta.15] - 2026-12-08
 
 配套桌面端 **Gemineko Hive `v1.2.9+`**：
