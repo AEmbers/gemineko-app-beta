@@ -1,4 +1,58 @@
 # Changelog
+## [0.8.0-beta.15] - 2026-12-08
+
+配套桌面端 **Gemineko Hive `v1.2.9+`**：
+
+### Fixed
+- 修复手机脱离局域网切至云中继后 Sidecar 反向通道假活断连：处于 `CloudSshRelay` 路由且旧子进程仍存活但 SSE 断流时强制重建中继与 `/api/mobile/events` 订阅，保障 `mobile_rpc` 与 `push_apk` 持续在线；
+- 修复 Gemini 网页大脑重启或切开关后每次只回一句话就新开新会话的问题（持久化恢复活跃 `/app/<chatId>` 会话 URL），并兼容移动版窄屏侧栏纯齿轮 `⚙` 设置按钮识别。
+
+## [0.8.0-beta.14] - 2026-12-08
+
+配套桌面端 **Gemineko Hive `v1.2.9+`**：
+
+### Added & Fixed
+- 打通「基米猫小号」原生 QQ 语音条主动群发与被动自动语音回复全链路，异常或缺少数字 UIN 时自动无感降级为文字气泡；
+- 升级 Root 纯数字硬件内环回直传，静音双 SmartPA 功放与物理数字硅麦并关闭通话回声对消算法，彻底消除外放泄音与水音（`finally` 内无条件可逆恢复）；
+- 根治 Shizuku / ADB 后台虚拟屏重连后遗留 `PrivilegedDisplayMain` 进程占用全局 `UiAutomation` 导致 `already registered!` 失败的真机 Bug。
+
+## [0.8.0-beta.13] - 2026-12-08
+
+配套桌面端 **Gemineko Hive `v1.2.9+`**：
+
+### Fixed
+- 彻底实现 TTS 多厂商配置与 Keystore 密钥完全隔离（每家独立 `profiles` 与加密密钥槽位），切换厂商不再串用旧 Endpoint 或密钥。
+
+## [0.8.0-beta.12] - 2026-12-08
+
+配套桌面端 **Gemineko Hive `v1.2.9+`**：
+
+### Added & Fixed
+- 新增云端 TTS 在线音色目录实时拉取（Gemini / ElevenLabs / MiniMax / OpenAI 兼容网关）与通义千问 10 款预设音色；首页迎宾快选条顺位第 1 置入「编排」模式；
+- 对齐 7 家云端 TTS 最新官方 HTTP API 规范，彻底修复主号打字窗口被分身猫娘误插字的隔离漏洞（Display 0 Fail-Closed + 草稿保护），修复桌面直连关闭后不触发自动语音朗读及试听播放器启动失败的问题。
+
+## [0.8.0-beta.11] - 2026-12-08
+
+配套桌面端 **Gemineko Hive `v1.2.9+`**：
+
+### Added
+- 全量多厂商云端 TTS（新增通义千问 / ElevenLabs）、快捷音色胶囊与养猫专属语音音色覆写；
+- 扩展模式 A 分身 QQ 全功能社交动作（发文件、原生语音气泡、加删好友、加退群）及防 Prompt Injection 安全门禁。
+
+## [0.8.0-beta.10] - 2026-12-08
+
+配套桌面端 **Gemineko Hive `v1.2.9+`**：
+
+### Added & Fixed
+- 模式 A 支持直接填写不可变 QQ 号 / 群号，通过后台虚拟屏自动探测真实昵称并直达投递；修复 Android 17 `inspect_tree` 节点为空及 Gemini 网页端明文 `http://` 跳转报错与一键开通 Task 云电脑权限。
+
+## [0.8.0-beta.9] - 2026-12-08
+
+配套桌面端 **Gemineko Hive `v1.2.9+`**：
+
+### Added
+- 上线「不打扰后台隔离虚拟屏」全栈闭环（Shizuku / Root 自动降维 `uid 2000` / 无线 ADB 三通道、全能交互画中画控制窗及 `phone_virtual_display` MCP 工具）。
+
 ## [0.8.0-beta.8] - 2026-12-07
 
 配套桌面端 **Gemineko Hive `v1.2.9+`**：
