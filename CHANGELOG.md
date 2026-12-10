@@ -1,4 +1,13 @@
 # Changelog
+## [0.8.3] - 2026-12-10
+
+配套桌面端 **Gemineko Hive `v1.2.10+`**：
+
+### Added & Fixed
+- 修复模式 B PRoot /dev/shm: Permission denied：为全部 PRoot 命令构造器在 -b /dev 后统一绑定私有可写目录 proot_tmp/shm:/dev/shm，并加固路径穿越校验
+- 加固 apt/dpkg/X11 安装与启动脚本：新增 [ -d /dev/shm ] 守卫、chmod 1777/700、APT::Sandbox::User 与 DNS 兜底、dpkg --configure -a 非交互选项、XDG_RUNTIME_DIR 与 /etc/machine-id 兜底及 X11 套接字就绪轮询
+- 增加二维码渲染就绪轮询（过滤 <12KB 未渲染纯白占位帧与纯黑 Xvfb 帧缓冲）、修复 Electron/QQ 存活探测误判与 /proc 整棵进程树干净清理，并补齐 Rust proptest 与 Kotlin 120 组确定性种子属性测试
+
 ## [0.8.2] - 2026-12-10
 
 配套桌面端 **Gemineko Hive `v1.2.10+`**：
