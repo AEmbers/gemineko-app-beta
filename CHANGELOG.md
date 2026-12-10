@@ -1,4 +1,12 @@
 # Changelog
+## [0.8.4] - 2026-12-10
+
+配套桌面端 **Gemineko Hive `v1.2.10+`**：
+
+### Added & Fixed
+- 根治模式 B 无头 Linux QQ 盒子启停误杀共用 ubuntu24 rootfs 的 agy 追踪进程 (ENOSYS)
+- 本机 PRoot 新增 process_group(0) 隔离、child.wait() 后台退出监听、瞬时孤儿清理与独立「本机 PRoot 引擎进程已退出」一键重启恢复卡片（同步防护 Android 17 PPK 查杀）
+
 ## [0.8.3] - 2026-12-10
 
 配套桌面端 **Gemineko Hive `v1.2.10+`**：
