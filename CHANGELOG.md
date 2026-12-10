@@ -1,4 +1,13 @@
 # Changelog
+## [0.8.5] - 2026-12-10
+
+配套桌面端 **Gemineko Hive `v1.2.10+`**：
+
+### Added & Fixed
+- 模式 B 无头 Linux QQ 盒子弹窗支持零膨胀纯 Kotlin LocalSocket + X11 XTEST 所见即所得触摸点击、FIT_CENTER 坐标映射与双拍自动刷新 (item:71)
+- 新增 7 态登录识别（精确区分历史账号待点登录与已登录在线），清除设置页状态卡内部路径与同义词堆叠
+- 修复 NekoChannelStateChanged { connected: false } 误覆写模式 B 运行态回归
+
 ## [0.8.4] - 2026-12-10
 
 配套桌面端 **Gemineko Hive `v1.2.10+`**：
