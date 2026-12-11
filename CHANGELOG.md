@@ -1,4 +1,14 @@
 # Changelog
+## [0.8.6] - 2026-12-11
+
+配套桌面端 **Gemineko Hive `v1.2.10+`**：
+
+### Added & Fixed
+- Verification Required 双通道识别与 64KiB 只读提取 Google 官方链接一键跳转验证
+- DSH Go 风格三段式规则引擎（应用名单 / 确认方式 / 解除限制）与 120s oneshot 就地审批、中文 ACTION_SET_TEXT 输入与 pm list users 只读放行
+- 后台虚拟屏默认开启 + DSH Go 5 项悬浮条（闲置透明度/自动收起/触摸穿透流光/多厂商系统灵动岛/完成后返回 Gemineko）
+- 本机 PRoot 与模式 B 无头全面置顶优先 + 容器按需挂载 NapCatQQ v4.18.42 原生打通文字/语音条/图片/文件全闭环，底部自动语音条文案同步覆盖双通道
+
 ## [0.8.5] - 2026-12-10
 
 配套桌面端 **Gemineko Hive `v1.2.10+`**：
