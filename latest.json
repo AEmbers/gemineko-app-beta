@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.9.0",
-  "versionCode": 90000,
-  "publishedAt": "2026-12-11T09:17:49.586Z",
-  "sizeBytes": 26973679,
-  "sha256": "73609e4e61527a53b8d493a5d1473703482f835156f325ac43385a205a935ac0",
-  "releasePageUrl": "https://github.com/AEmbers/gemineko-app-beta/releases/tag/v0.9.0",
-  "changelogMarkdown": "- **离线语音与音色工坊 · 纯离线 Qwen3-TTS `0.6B` + `1.7B-VoiceDesign` 一句话定制音色 (`#86`)**：\n  - 新增「离线语音与音色工坊」专属二级页（`AppRoute::VoiceStudio`）及「更多 / 全部功能 / 设置」双置顶高亮入口卡，彻底免 Key 零上传，一键总开关自动覆盖对话朗读与 QQ 语音；\n  - 端侧集成 pure-C++/ggml 量化 Qwen3-TTS `0.6B` 极速朗读引擎、`qwen3_speaker_encoder` 3 秒本地音频克隆（导出专属 `.gspk` 音色）与 `1.7B-VoiceDesign`（`>= 10 GiB` 物理内存门禁）自然语言一句话定制音色 + 一键固化为 `0.6B` 日常音色；\n  - 支持基于共享 3 件套（`decoder` / `speaker_encoder` / `qwen_bpe.bin`）自动选择省流量增量包（`addon`）或完整包（`full`），并打通 Sidecar 局域网镜像 + 国内加速镜像（`gh-proxy.com` / `ghfast.top`）+ GitHub Release `v0.9.0` 原站多源断点续传与 SHA-256 校验；\n  - 同步优化音色工坊卡片 ② 音色命名 placeholder 与卡片 ① 顶部副标题排版，消除窄屏截断与孤字换行。\n- **三层托管手机规则与 4 个内置 Skill 自动同步 (`#85`)**：\n  - 随 APK 自动安装/同步三层托管手机环境规则及 `gemineko-mobile-guide`、`gemineko-neko-qq`、`gemineko-phone-control`、`gemineko-theme-studio` 4 个内置 Skill，让本机 PRoot 智能体开箱掌握操控、养猫与主题定制能力。\n- **`phone_screencap` PRoot 直读路径与微信主屏无障碍无缝回退 (`#87`)**：\n  - 打通 `phone_screencap` 的 PRoot 容器内可读挂载路径，AI 本机执行截屏后可直接读取图片分析；\n  - 修复微信主屏 `uiautomator dump` 拿不到节点时未无缝回退无障碍树的问题，并在虚拟屏受限时自动切换/提供清晰的兼容性降级引导。\n- **模式 B 二维码 `120s` TTL、`AlwaysExempt` 全放开、PRoot 冷启提速与横屏悬浮重锚 (`#84`)**：\n  - 修复模式 B 登录二维码 `120s` TTL 缓存、管理控制 MCP 链路与主循环异步不阻塞；\n  - 「始终免确认（`AlwaysExempt`）」全放开底层控制能力，同步优化本机 PRoot 引擎冷启动耗时与桌宠/悬浮条在横屏旋转后的自动贴边重锚。\n- **输入栏双层混合指令预测（0 消耗本地推理 + 高频 LRU + 触屏胶囊）**：\n  - 新增第 1 层 `< 1ms` 零消耗上下文预测与有界 `256` 条本地高频前缀补全 LRU（严格过滤敏感凭据不落盘），搭配第 2 层可选轻量 AI 预测、Ghost Text 灰字与触屏快捷胶囊。\n- **类 DSH Go「发现新版本」与国内/VPN 双通多源竞速自动更新**：\n  - 新增多源并发 `latest.json` 清单竞速（jsDelivr / Fastly / `gh-proxy.com` / `ghfast.top` / GitHub Raw & API）择高合并窗口，发现新版后展示「发现新版本」横幅与详情弹窗，支持 HTTP 206 断点续传与包名/版本号/SHA-256 三重防篡改校验。",
+  "versionName": "0.9.1",
+  "versionCode": 90100,
+  "publishedAt": "2026-12-11T11:36:34.412Z",
+  "sizeBytes": 27026355,
+  "sha256": "e50de1f60de6f8206a05c51db44db2bfeaec9f6aafa532c09326921c89ae87d6",
+  "releasePageUrl": "https://github.com/AEmbers/gemineko-app-beta/releases/tag/v0.9.1",
+  "changelogMarkdown": "- **修复 `0.6B-Base` 真机合成失真与残差码本塌缩**：\n  - 根治 `CodePredictor` 使用 `ggml_gallocr` 动态图内存复用在 Frame 1+ 覆写 `pos_t` 与 `mask` 张量导致的残差码本归零/尖啸问题（将相关输入/位置/掩码张量移出动态复写区放入常驻缓存）；\n  - 优化 JNI 默认采样与重复惩罚参数（`temperature=0.7`、`top_k=50`、`top_p=0.95`、`repetition_penalty=1.05` 并跳过 `eos_id`），全面恢复清晰流畅人声与自然 EOS 收口。\n- **免 Root 高频大核自动绑定 + 全链路 `24kHz AudioTrack MODE_STREAM` 真流式边算边播**：\n  - 自动探测 `/sys/devices/system/cpu/cpu*/cpufreq/cpuinfo_max_freq` 与 `sched_getaffinity`，免 Root 绑定 Top-N 高频大核加速端侧推理；\n  - 新增 `nativeSynthesizeStreaming` / `nativeSynthesizeVoiceDesignStreaming` 流式 JNI 与 `StreamingPcmAudioPlayer`，覆盖 `1.7B` 文字捏声试听、`0.6B` 音色库试听与日常对话分句流式朗读，显著压低首字出声延迟（TTFA），并支持 `< 50 ms` 瞬断取消与零重叠互斥。\n- **100% 原创「哈基米 (`hakimi`)」默认音色上线 + 老设备免重下静默迁移**：\n  - 基于 `1.7B-VoiceDesign` 纯文字合成并提取 `4,160 B` 原创猫娘声纹锚点 `android/app/src/main/assets/tts/hakimi.gspk`，同步重打干净 `0.6B` 模型包（`qwen3-tts-0.6b-pack-0.6b-v0.9.1.tar.gz`）；\n  - 支持老设备已有设置与本地音色文件免重下自动静默迁移，并新增静态隐私隔离门禁。\n- **离线语音工坊口碑与交互精修**：\n  - 音色试听严禁静默回退系统机械 TTS（未装模型 0 发声 + 红色警告横条 + 一键下载引导）；\n  - 消除 `1.7B` 独立包/增量包文案误导，支持高配机（`>= 10 GiB`）单装 `1.7B` 直接流式朗读；\n  - 修复中文/Unicode 自定义音色名持久化与 `speakers_meta.json` 原子同步，并打通端侧状态快照一致性。",
   "downloadUrls": [
-    "https://gh-proxy.com/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.0/gemineko-app-v0.9.0-arm64-v8a.apk",
-    "https://ghfast.top/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.0/gemineko-app-v0.9.0-arm64-v8a.apk",
-    "https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.0/gemineko-app-v0.9.0-arm64-v8a.apk"
+    "https://gh-proxy.com/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.1/gemineko-app-v0.9.1-arm64-v8a.apk",
+    "https://ghfast.top/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.1/gemineko-app-v0.9.1-arm64-v8a.apk",
+    "https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.1/gemineko-app-v0.9.1-arm64-v8a.apk"
   ]
 }
