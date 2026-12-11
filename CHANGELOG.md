@@ -1,4 +1,14 @@
 # Changelog
+## [0.8.7] - 2026-12-11
+
+配套桌面端 **Gemineko Hive `v1.2.10+`**：
+
+### Added & Fixed
+- 「始终免确认（AlwaysExempt）」全放开底层 ADB Shell 直通 run_shell_raw，普通模式新增只读 logcat -d 白名单并同步 UI 与 MCP 描述
+- 根治模式 B NapCatQQ 7 秒挂载竞态（追踪 activeNapcatMounted 安全重启保留 /root/.config/QQ 且不误杀 agy acp），阻断 QQ 热更目录（3.2.36-*）绕过挂载并新增 UI 一键重启挂载按钮
+- 修正模式 B 在线状态判定（connected = running && logged_in_online && onebot_reachable），从 /get_login_info 回写实际 user_id/nickname 并透出 lastError
+- 新增 128 条有界出站投递回执表（neko_cat_status.recentDeliveries）与 waitResultMs（0..=15000）毫秒级唤醒，覆盖模式 A/B 出站投递全链路
+
 ## [0.8.6] - 2026-12-11
 
 配套桌面端 **Gemineko Hive `v1.2.10+`**：
