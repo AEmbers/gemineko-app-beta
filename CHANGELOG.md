@@ -1,4 +1,13 @@
 # Changelog
+## [0.9.2] - 2026-12-11
+
+配套桌面端 **Gemineko Hive `v1.2.10+`**：
+
+### Added & Fixed
+- 修复模式 B 无头 Linux QQ 盒子死锁与刷新二维码无效（#88）：废除 NAPCAT_QUICK_ACCOUNT 并 unset 三变量，改用 -q <uin>（失败回退生码）与 enableQuickLogin=false 直出生码，消除黑帧误报并修复 JSONObject.NULL
+- 修复 1.7B 流式试听偶发卡顿/顿挫（#89）：StreamingPcmAudioPlayer 新增 ~1.5s 自适应起播预缓冲（0.6B 保持 0 预缓冲秒开口）与 2ms 跨块接缝斜坡平滑
+- 移除手机操控 / ADB 执行成功后的巨型绿色 Toast 刷屏并加全局有界单行截断（<= 160 字符 UTF-8 安全截断）
+
 ## [0.9.1] - 2026-12-11
 
 配套桌面端 **Gemineko Hive `v1.2.10+`**：
