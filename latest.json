@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.9.3",
-  "versionCode": 90300,
-  "publishedAt": "2026-12-12T09:00:49.452Z",
-  "sizeBytes": 28177124,
-  "sha256": "f0a4b5558f519eb9479f8bb43b92d3225b61ce9b03703f330f3ed882d8be0976",
-  "releasePageUrl": "https://github.com/AEmbers/gemineko-app-beta/releases/tag/v0.9.3",
-  "changelogMarkdown": "- 改进本地语音播放，修复连续点击 0.6B 试听时旧请求抢播或覆盖新状态的问题，减少流式播放时的尾音丢失。长句生成速度仍受设备性能影响。\n- 本地语音引擎按设备支持的 ARM 指令集选择推理库，改善兼容性。\n- 养猫模式下，明确指定为文字的消息保持文字。模式 B 的自动语音超过长度限制或在发送前合成失败时，可按原气泡回退到文字。\n- 养猫 A、B 通道分别记住网页对话地址。升级后请分别确认对话，两个通道仍共用系统 WebView 的登录状态。\n- 本机 PRoot 观测台新增首字延迟、输出速率和上下文用量，估算值单独标明。\n- 修复部分会话串线、重复消息合并、附件处理和断点续传问题，改善模型安装中断后的恢复。",
+  "versionName": "0.9.4",
+  "versionCode": 90400,
+  "publishedAt": "2026-12-12T22:57:49.717Z",
+  "sizeBytes": 28176765,
+  "sha256": "e4c30f41fd2a5342af89b20fdf47aa625c9f1d4a345e9feb56c47ced6d499bbb",
+  "releasePageUrl": "https://github.com/AEmbers/gemineko-app-beta/releases/tag/v0.9.4",
+  "changelogMarkdown": "- 修复本机 PRoot 发图/执行时 `stderr` 输出超过 64 KiB 管道缓冲区导致的假死：改为后台异步分块排空并保留 `<= 8 KiB` UTF-8 安全尾部诊断信息，同时绑定挂载 `cacheDir/attachments` 至容器内路径，防止无挂载裸路径静默失败。\n- 为 ACP `session/prompt` 增加流式活性/空闲超时（默认 120s，收到流式事件或待用户审批时自动续期）与 `Subscription` RAII 槽位必释放，并在断流/超时后清理半死连接、新消息前自动 `session/cancel` 与回收挂起轮次。\n- 修复聊天报错隐藏与红标/异常状态残留：收到错误事件后自动切回对话流滚底展示脱敏截断错误卡片，点击新消息发送或关闭错误卡片时同步复位 `ErrorHiss` 情绪、预测词与悬浮窗「异常」红标。",
   "downloadUrls": [
-    "https://gh-proxy.com/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.3/gemineko-app-v0.9.3-arm64-v8a.apk",
-    "https://ghfast.top/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.3/gemineko-app-v0.9.3-arm64-v8a.apk",
-    "https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.3/gemineko-app-v0.9.3-arm64-v8a.apk"
+    "https://gh-proxy.com/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.4/gemineko-app-v0.9.4-arm64-v8a.apk",
+    "https://ghfast.top/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.4/gemineko-app-v0.9.4-arm64-v8a.apk",
+    "https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.4/gemineko-app-v0.9.4-arm64-v8a.apk"
   ]
 }
