@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.9.4",
-  "versionCode": 90400,
-  "publishedAt": "2026-12-12T22:57:49.717Z",
-  "sizeBytes": 28176765,
-  "sha256": "e4c30f41fd2a5342af89b20fdf47aa625c9f1d4a345e9feb56c47ced6d499bbb",
-  "releasePageUrl": "https://github.com/AEmbers/gemineko-app-beta/releases/tag/v0.9.4",
-  "changelogMarkdown": "- 修复本机 PRoot 发图/执行时 `stderr` 输出超过 64 KiB 管道缓冲区导致的假死：改为后台异步分块排空并保留 `<= 8 KiB` UTF-8 安全尾部诊断信息，同时绑定挂载 `cacheDir/attachments` 至容器内路径，防止无挂载裸路径静默失败。\n- 为 ACP `session/prompt` 增加流式活性/空闲超时（默认 120s，收到流式事件或待用户审批时自动续期）与 `Subscription` RAII 槽位必释放，并在断流/超时后清理半死连接、新消息前自动 `session/cancel` 与回收挂起轮次。\n- 修复聊天报错隐藏与红标/异常状态残留：收到错误事件后自动切回对话流滚底展示脱敏截断错误卡片，点击新消息发送或关闭错误卡片时同步复位 `ErrorHiss` 情绪、预测词与悬浮窗「异常」红标。",
+  "versionName": "0.9.5",
+  "versionCode": 90500,
+  "publishedAt": "2026-12-13T01:04:33.014Z",
+  "sizeBytes": 28194737,
+  "sha256": "7b2045e175a71af7c8cebcac87832469702a136ca335a86d27fa08372821371e",
+  "releasePageUrl": "https://github.com/AEmbers/gemineko-app-beta/releases/tag/v0.9.5",
+  "changelogMarkdown": "- 打通本机 PRoot `session/load` 与 `HostId::local()` 自动/手动 `session/list` 遇到 `(-32000) Authentication required` 时的一键重登引导卡（发布 `CoreEvent::ErrorOccurred` 并清除 `loading_session_id`），同时在 `use_gemini_api_key` 且密钥非空时安全支持 `authenticate(\"gemini-api-key\")`。\n- 区分本机 PRoot 与远端主机文案：移除 `AcpError::Rpc` 硬编码的「远端 ACP」，本机提示统一标注「本机 ACP 服务 / 本机 AI 引擎」，首页空态续聊区块展示「接着刚才的本机任务」与 `LOCAL SYNC · N`。\n- 新增 Android 非环回系统代理安全透传（`GeminekoBridge.getSystemProxyJson` + `ProotEnvironment::configure_system_proxy`，自动补齐 `HTTPS_PROXY` 与含 `127.0.0.1,localhost,::1` 的 `NO_PROXY` 并脱敏凭据），并在 `agy acp --login` 遇到 `oauth2.googleapis.com` / `dial tcp` / `i/o timeout` 超时时展示 VPN 分应用放行及一键重开登录页中文引导。",
   "downloadUrls": [
-    "https://gh-proxy.com/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.4/gemineko-app-v0.9.4-arm64-v8a.apk",
-    "https://ghfast.top/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.4/gemineko-app-v0.9.4-arm64-v8a.apk",
-    "https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.4/gemineko-app-v0.9.4-arm64-v8a.apk"
+    "https://gh-proxy.com/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.5/gemineko-app-v0.9.5-arm64-v8a.apk",
+    "https://ghfast.top/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.5/gemineko-app-v0.9.5-arm64-v8a.apk",
+    "https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.5/gemineko-app-v0.9.5-arm64-v8a.apk"
   ]
 }
