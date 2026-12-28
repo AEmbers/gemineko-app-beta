@@ -1,4 +1,11 @@
 # Changelog
+## [0.9.7] - 2026-12-28
+
+配套桌面端 **Gemineko Hive `v1.2.20+`**：
+
+### Added & Fixed
+- 适配 Antigravity 2.41~2.43.1（Helium 第 6 角色、双 Orchestrator、XHigh、PRoot agy 1.6.5），报错默认折叠防溢出、切换大会话 LRU 热缓存秒开、胶囊预测升级多轮 14 场景与历史语境召回，并包含 ACP 取消卡死修复。
+
 ## [0.9.4] - 2026-12-13
 
 - 修复本机 PRoot 发图/执行时 `stderr` 输出超过 64 KiB 管道缓冲区导致的假死：改为后台异步分块排空并保留 `<= 8 KiB` UTF-8 安全尾部诊断信息，同时绑定挂载 `cacheDir/attachments` 至容器内路径，防止无挂载裸路径静默失败。
