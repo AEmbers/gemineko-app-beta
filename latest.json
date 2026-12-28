@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.9.7",
-  "versionCode": 90700,
-  "publishedAt": "2026-12-28T21:56:34.683Z",
-  "sizeBytes": 28394670,
-  "sha256": "ee68fbab853431a12f544b1eb8c58cef28c19b06da3b3c895b1959d056e01ea1",
-  "releasePageUrl": "https://github.com/AEmbers/gemineko-app-beta/releases/tag/v0.9.7",
-  "changelogMarkdown": "- 适配 Antigravity 2.41~2.43.1（Helium 第 6 角色、双 Orchestrator、XHigh、PRoot agy 1.6.5），报错默认折叠防溢出、切换大会话 LRU 热缓存秒开、胶囊预测升级多轮 14 场景与历史语境召回，并包含 ACP 取消卡死修复。",
+  "versionName": "0.9.8",
+  "versionCode": 90800,
+  "publishedAt": "2026-12-28T22:57:42.966Z",
+  "sizeBytes": 28394338,
+  "sha256": "8ae556339e89d25cb6ab43c7f2ee8e9cc2fdc8e4bb0957bda52894bcfbac4149",
+  "releasePageUrl": "https://github.com/AEmbers/gemineko-app-beta/releases/tag/v0.9.8",
+  "changelogMarkdown": "- Gemineko App v0.9.8 公测版发布（配套桌面端 Gemineko Hive v1.2.21+）。",
   "downloadUrls": [
-    "https://gh-proxy.com/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.7/gemineko-app-v0.9.7-arm64-v8a.apk",
-    "https://ghfast.top/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.7/gemineko-app-v0.9.7-arm64-v8a.apk",
-    "https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.7/gemineko-app-v0.9.7-arm64-v8a.apk"
+    "https://gh-proxy.com/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.8/gemineko-app-v0.9.8-arm64-v8a.apk",
+    "https://ghfast.top/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.8/gemineko-app-v0.9.8-arm64-v8a.apk",
+    "https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.8/gemineko-app-v0.9.8-arm64-v8a.apk"
   ]
 }
