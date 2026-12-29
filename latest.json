@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.9.8",
-  "versionCode": 90800,
-  "publishedAt": "2026-12-28T22:57:42.966Z",
-  "sizeBytes": 28394338,
-  "sha256": "8ae556339e89d25cb6ab43c7f2ee8e9cc2fdc8e4bb0957bda52894bcfbac4149",
-  "releasePageUrl": "https://github.com/AEmbers/gemineko-app-beta/releases/tag/v0.9.8",
-  "changelogMarkdown": "- Gemineko App v0.9.8 公测版发布（配套桌面端 Gemineko Hive v1.2.21+）。",
+  "versionName": "0.9.9",
+  "versionCode": 90900,
+  "publishedAt": "2026-12-29T00:18:33.754Z",
+  "sizeBytes": 28396458,
+  "sha256": "e9fb07a04ba626eee263ae06f9e67986abe9b391a6bc9247b4bdc4bd00524e01",
+  "releasePageUrl": "https://github.com/AEmbers/gemineko-app-beta/releases/tag/v0.9.9",
+  "changelogMarkdown": "- Gemineko App v0.9.9 公测版发布（配套桌面端 Gemineko Hive v1.2.21+）。",
   "downloadUrls": [
-    "https://gh-proxy.com/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.8/gemineko-app-v0.9.8-arm64-v8a.apk",
-    "https://ghfast.top/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.8/gemineko-app-v0.9.8-arm64-v8a.apk",
-    "https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.8/gemineko-app-v0.9.8-arm64-v8a.apk"
+    "https://gh-proxy.com/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.9/gemineko-app-v0.9.9-arm64-v8a.apk",
+    "https://ghfast.top/https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.9/gemineko-app-v0.9.9-arm64-v8a.apk",
+    "https://github.com/AEmbers/gemineko-app-beta/releases/download/v0.9.9/gemineko-app-v0.9.9-arm64-v8a.apk"
   ]
 }
